@@ -1,6 +1,6 @@
 
 // Select database
-use eventsDB;
+db = db.getSiblingDB("eventsDB");
 
 // Initial setup: Insert 6 events
 db.events.insertMany([
